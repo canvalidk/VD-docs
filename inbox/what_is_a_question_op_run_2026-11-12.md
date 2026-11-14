@@ -5,6 +5,7 @@
 **Status:** record. Claude-authored at Can's request (Claude offered "I can write this run up as a record"; Can: "Sure yes please.", 12 November 2026, 15:45), from the conversation of 12 November 2026 (Claude app, VD folders project). Can's statements are marked *(stated)*, quoted as typed, with the time sent. Everything else is *(analysis)* and is Claude's.
 **Grades:** *Ruled*: he stated it as a decision or correction. *Agreed*: stated or accepted without being framed as a ruling. *Forced*: Claude's derivation from rows above it. *Proposed*: Claude's suggestion, not accepted. *Open*: not settled.
 **Companion record:** `op_technique_overlapping_problems_2026-11-12.md`, which explains the technique and its terms (Aligning Statement, easy, interfering, built opposite, claimed mirror).
+**Updated 14 November 2026** at Can's request ("Yes please", 13:47, to Claude's offer to correct this record): section 8 was added and parked item 7 was corrected. Nothing else was changed.
 **Not sorted.** The subject is the foundation of the VD (what counts as a question), which points to Theory or Core. Placement is the sorter's call.
 **Not checked against the repo.** Section 6 raises a question about the VD's foundation from Claude's general knowledge of the project, not from a fresh read of the Authority Dictionary entries.
 
@@ -101,7 +102,48 @@ Can works in two modes, and during generation Claude parks critiques for deliver
 4. **Does the second batch count?** Can's criterion is that a statement is aligning if it seems to force an answer. The harder cases force something out of the setup instead. They were written up as aligning without a ruling.
 5. **"All statements" and Russell.** The technique's preferred set is all statements. Russell's case is a set of everything that contains an item which breaks the questions. The same may apply to the technique's own set.
 6. **September's run.** On the mass estimator the technique pinned the centre and not the shape. Today's run worked on a philosophical target. Whether OP can do work on a quantitative problem is still unshown.
-7. **Novelty.** The first batch and the status claim are in Mackie (1964). The second batch is unified by Lawvere (1969). The bridge between them and the sorting by pair and shape may be new. No systematic search has been done, and Priest's *Beyond the Limits of Thought* has not been read.
+7. **Novelty.** The first batch and the status claim are in Mackie (1964). The second batch is unified by Lawvere (1969). The bridge between them and the sorting by pair and shape may be new. No systematic search has been done, and Priest's *Beyond the Limits of Thought* has not been read. **Corrected 14 November:** Priest's book has now been read in part. The bridge between the two batches is his, and so is the line between paradox and theorem. See section 8 and the companion record.
 8. **Sourcing.** Most historical claims rest on encyclopedia entries, several of them read only in part.
 
 One parked item is a conjecture, not a critique: two questions overlap when one is the standard (is it true, does it exist) and the other is the access (can it be doubted, proved, conceived). Can's ruling at the time was "we don't need to know yet".
+
+## 8. Addendum, 14 November 2026
+
+Added after two later exchanges: the rest of the question row (12 November, late evening) and a partial reading of Priest's *Beyond the Limits of Thought* (14 November). Everything here is *(analysis)* and Claude's unless marked.
+
+### The rest of the row
+
+*(stated, 12 November, 23:45)* "can you do my question one?"
+
+Claude tried each statement shape on the pair, asked as a question. The full table is in the companion record under "Row: Is it a question? / Does it have an answer?". The cells that bear on the fork in section 5:
+
+1. **The bridge question is safe.** *(Forced)* If "Does every question have an answer?" had no answer, some question would lack one, so the answer would be "no". So it has an answer. The VD's founding assumption cannot be turned into an unanswerable question. Which answer it has is not forced.
+2. **Two answers against none.** *(Forced)* "Is the answer to this question yes?" has two answers that fit. "Is the answer to this question no?" has none. *(Open)* The rule "every question has an answer" has to say whether that means at least one or exactly one. If exactly one, the "yes" question is excluded as well, for the opposite reason.
+3. **The revenge question.** *(Forced)* "Is the answer to this question no, or is this gibberish?" Yes fails and no fails. Calling it gibberish makes "it is gibberish" true, so the answer is yes, so it is not gibberish. This is the concrete form of open item 1 in section 6.
+4. **The conjunction.** "What is a question nobody has ever asked?" has examples, and giving one destroys it. Whether that counts as having an answer is open item 3 in section 6.
+
+### The game-show board
+
+*(stated, 12 November, 23:52)* "this is like that one 'who wants to be a millionaire' question... this one", with an image of the board: "If you choose an answer to this question at random, what is the chance that you will be correct?", options 25%, 0%, 50%, 25%.
+
+*(analysis)* No option fits. The verdict reached from outside, "so the chance is 0%", is itself on the board, which makes it wrong. The 0% option does the job of the "or is this gibberish?" clause. Without it the question is merely broken and can be called so from outside. Changing the options gives each case: no answer (as shown), one answer (25%, 50%, 60%, 75%), two answers (25%, 50%, 50%, 60%).
+
+*(Proposed)* A defence for the gibberish side of the fork: the verdict "that string is gibberish" is stated one level up and never becomes an available answer at the level below.
+
+### Priest's objections to both exits
+
+Priest's book argues against the two exits discussed for the fork. Page numbers are from the first edition (1995).
+
+- **Levels.** Splitting a predicate into levels or contexts only moves the paradox: take "true at some level" and the construction runs again (pp. 168–170). This is an objection to the defence proposed just above.
+- **Meaninglessness.** The language ruled meaningless is the language the solution is stated in, and it is plainly understood (pp. 253–254). This is an objection to "everything else is just gibberish" as it stands.
+- **His general claim.** A contradiction suppressed at one place comes back at another, usually as something that can no longer be said (p. 249).
+
+Priest's own conclusion is that the contradictions are true, which Can's reading of OP as a trick does not accept. *(Open)* The VD's rule needs an answer to pp. 168–170 and pp. 253–254 that does not accept that conclusion. None has been worked out.
+
+### Where the VD's rule sits
+
+*(analysis)* "Every question has an answer" makes the pair nested: questions sit inside the things that have answers. On the rows worked in the companion record, nested pairs are where the self-denying shape turns into contradiction, and that is what happened in section 3. The exit taken in section 5, "then it is not a question", is the standard one of denying that the item was in the totality.
+
+### Novelty of this row
+
+No source was found for the row as laid out. The "no" question is folklore. Varzi, "The Best Question" (2001), says that self-referential questions are familiar in the logic of questions and cites Belnap and Steel, whose book was not opened. Two searches were run, which is not a literature review.

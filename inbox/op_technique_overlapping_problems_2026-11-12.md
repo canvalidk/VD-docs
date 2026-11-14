@@ -1,8 +1,9 @@
 # The OP Technique (Overlapping Problems)
 
 **Status:** record. Markdown copy of the Claude doc "The OP Technique (Overlapping Problems)", written to `inbox/` at Can's request ("Also add the doc we built to the inbox", 12 November 2026, 15:45). Built in one session on 12 November 2026 (Claude app, VD folders project). The technique and its name are Can's. The wording, the worked tables, the historical write-ups and the comparisons with the literature are Claude's, and were offered, not ruled on, except where the text says so.
-**Live copy:** https://claude.ai/artifact/SEPrGqbZJiTCQJswLZLHLk (this file is a copy of its text as it stood at the end of that session).
+**Live copy:** https://claude.ai/artifact/SEPrGqbZJiTCQJswLZLHLk (this file is a copy of its text as it stood on 14 November 2026).
 **Companion record:** `what_is_a_question_op_run_2026-11-12.md`, the first run of the technique on a question of Can's own.
+**Updated 14 November 2026** at Can's request ("Yes please", 13:47, to Claude's offer to correct this record and add the rows): the grid section, the Priest section and the list of what is left for OP were added, and three passages that claimed the bridge between the two batches for this document were corrected. The live copy has the same changes.
 **Not sorted.** Placement is the sorter's call.
 
 Nov 12, 2026 · Can Valid
@@ -288,13 +289,139 @@ So there may be two useful ways to sort the examples: by question pair, and by t
 
 Yanofsky's moral is that "there will be trouble when things deal with their own properties". OP may turn out to be the loose, philosophical version of that scheme, one that also reaches the first batch.
 
+**Correction, 14 November.** Priest (1995) already reaches the first batch, and with a precise schema, not a loose one. See "Second neighbour: Priest (1995)" under Neighbouring ideas.
+
+## The grid: five rows worked
+
+Added on 14 November from the sessions of 12 and 14 November. Each row fixes one question pair and tries every statement shape on it. The cells were worked informally, to the standard "seems to force". They are Claude's, offered and not ruled on. Owners marked "from memory" were not checked against a source.
+
+**The shapes.**
+
+- **Blanket:** "every statement is X" or "no statement is X".
+- **Existence:** "some statement is X".
+- **Self-denying:** "this statement is not X".
+- **Self-affirming:** "this statement is X".
+- **Bridge:** "everything X is true", or the reverse. Priest uses "bridge principle" for something else, the truth schema.
+- **Conjunction:** "p, and p is not X".
+
+### Row: Can it be doubted? / Is it true?
+
+"Can be doubted" is read as "someone is actually able to doubt it".
+
+| Shape | Statement | What gets forced | Known owner |
+| --- | --- | --- | --- |
+| Blanket yes | "Every statement can be doubted." | Doubted: yes. True: open | Can's statement A |
+| Blanket no | "No statement can be doubted." | False as soon as anyone doubts anything | Mirror of A |
+| Existence | "Some statement can be doubted." | True: trying to doubt it makes it true | Descartes's move |
+| Self-denying | "This statement cannot be doubted." | Doubted: yes. True: no. Doubting it makes it false | None known |
+| Self-affirming | "This statement can be doubted." | A fork, described below | The Knower paradox, under one reading |
+
+**The self-affirming cell.** Doubting the statement makes it true, and that gives an argument for it. If doubt is free, the statement is simply true and doubtable. If proof ends doubt, proving it removes the doubt that made it true, and the first question has no stable answer. Descartes's method needs the second rule.
+
+**The pair is nested under one reading.** Read "can be doubted" as "is not certain". Whatever is certain is true, so the pair becomes nested, and the self-affirming cell becomes the Knower paradox (Kaplan and Montague, 1960) with certainty in place of knowledge.
+
+The two bridge cells were not worked. "Whatever cannot be doubted is true" is Descartes's own rule.
+
+### Row: Is it believed? / Is it true?
+
+"Believed" means believed by someone.
+
+| Shape | Statement | What gets forced | Known owner |
+| --- | --- | --- | --- |
+| Blanket no | "Nobody believes anything." | Believed implies false. It can be true but never truly believed | The standard objection to eliminative materialism (from memory) |
+| Existence | "Someone believes something." | Believed implies true | None named |
+| Self-denying | "Nobody believes this statement." | The two questions always get opposite answers | Buridan, Burge, Conee, Grim (from memory) |
+| Self-affirming | "Someone believes this statement." | The two questions always get the same answer | Smullyan, *Forever Undecided* (from memory) |
+| Bridge, yes | "Everything believed is true." | False once one person believes it false | Protagoras, through Plato |
+| Bridge, no | "Everything believed is false." | If anyone believes it, some other belief is true | Prior (1961), as reported in Priest, p. 58 |
+| Conjunction | "p, and nobody believes p." | Can be true, cannot be truly believed | Moore |
+
+**Self-denying.** The statement is always either a believed falsehood or an unbelieved truth. So any group of believers is in error or ignorant about at least one thing. This is the shape of Gödel's result (unsound or incomplete) on a pair that is not nested, with no contradiction.
+
+**Self-affirming.** Believing it makes it true and rejecting it makes it false. It is a single statement for which Protagoras is right.
+
+**Bridge, no.** The forced answer is about a different statement from the one fed in: a second, true belief must exist.
+
+### Row: Can it be conceived? / Does it exist?
+
+The items are things, so some shapes are descriptions.
+
+| Shape | Statement or description | What gets forced | Known owner |
+| --- | --- | --- | --- |
+| Blanket no, first question | "Nothing can be conceived." | False: considering it is conceiving something | Gorgias (from memory) |
+| Blanket no, second question | "Nothing exists." | False: the thought of it exists | The cogito shape |
+| Bridge, one way | "Whatever can be conceived exists." | Reject it, or hold that non-existent things cannot be conceived | Parmenides (from memory) |
+| Bridge, other way | "Whatever exists can be conceived." | The counterexample cannot be produced | Berkeley; Priest, ch. 4 |
+| Limit | "The greatest conceivable thing." | Exists (claimed) | Anselm, Gaunilo |
+| Limit, mirrored | "The worst conceivable thing." | Exists by the same rule | The "devil" parodies of Anselm (from memory) |
+| Conjunction | "A thing that exists and that nobody conceives of." | Naming one conceives it | Berkeley; Priest, ch. 4 |
+| Self-denying | "The thing that exists only while nobody conceives of it." | Conceived, so it does not exist | None known |
+| Self-affirming | "The thing that exists exactly when someone conceives of it." | Conceived, so it exists | Searle on social facts (from memory) |
+
+The hidden rule of this row is that a description picks out a thing with the described properties. Priest names it the Characterisation Principle and says it fails in general (pp. 61–65).
+
+### Row: Is it known? / Is it true?
+
+This pair is nested: whatever is known is true.
+
+| Shape | Statement | What gets forced | Known owner |
+| --- | --- | --- | --- |
+| Blanket no | "Nothing is known." | Cannot be known | The sceptic's thesis; Priest, ch. 3 |
+| Existence | "Something is known." | Its denial can never be known | None named |
+| Self-denying | "Nobody knows this statement." | Contradiction | Kaplan and Montague (1960), as reported in Priest, p. 59 |
+| Self-affirming | "Somebody knows this statement." | Same answers: known and true, or unknown and false | None named |
+| Bridge, down | "Everything known is true." | True by the meaning of "know" | By definition |
+| Bridge, up | "Every truth can be known." | Then every truth is known | Fitch |
+| Conjunction | "p, and nobody knows p." | Can be true, cannot be known | Fitch |
+
+**Why this row breaks.** On the belief row the self-denying shape had two resting places: believed and false, or unbelieved and true. Here the first is closed, because nothing known is false. So the statement must be unknown and true. But that was just worked out, which looks like knowing it.
+
+**Caution.** In the provable row the self-affirming sentence is forced to "yes" by Löb's theorem. The same reasoning applied to knowledge proves that everything is known. This was parked, not worked through.
+
+### Row: Is it a question? / Does it have an answer?
+
+Can's own pair, from the companion record of his run. The items are questions. The first three cells are from that run.
+
+| Shape | The question | What gets forced |
+| --- | --- | --- |
+| Self-affirming, second question | "Does this question have an answer?" | Yes |
+| Self-denying, second question | "Does this question have no answer?" | No |
+| Blanket no, first question | "Are there no questions?" | No |
+| Existence, first question | "Are there any questions?" | Yes: asking it supplies one |
+| Self-affirming, first question | "Is this a question?" | Yes |
+| Blanket no, second question | "Does no question have an answer?" | No: a yes would be an answer |
+| Bridge | "Does every question have an answer?" | It must have an answer. Which one stays open |
+| Answer is yes | "Is the answer to this question yes?" | Yes fits and no fits: two answers |
+| Answer is no | "Is the answer to this question no?" | Nothing fits (the fork in the companion record) |
+| Revenge | "Is the answer to this question no, or is this gibberish?" | Nothing fits, and calling it gibberish makes the answer yes |
+| Conjunction | "What is a question nobody has ever asked?" | Examples exist, but giving one destroys it |
+
+**The bridge question is safe.** If "Does every question have an answer?" had no answer, some question would lack one, so the answer would be "no". So it has an answer.
+
+**Two answers against none.** "Is the answer yes?" has two answers that fit. "Is the answer no?" has none. A rule that every question has an answer has to say whether that means at least one or exactly one.
+
+**The game-show board.** Can's example (12 November): "If you choose an answer to this question at random, what is the chance that you will be correct?", with the options 25%, 0%, 50%, 25%. No option fits, and "so the chance is 0%" is itself an option, which makes it wrong. Changing the options gives each case: no answer (as shown), one answer (25%, 50%, 60%, 75%), two answers (25%, 50%, 50%, 60%).
+
+**Owners.** The "no" question is folklore. Varzi (2001) notes that self-referential questions are familiar in the logic of questions, and cites Belnap and Steel. No source was found for the row as laid out here. Two searches were run, which is not a literature review.
+
+### What the five rows show
+
+All of this is Claude's reading, and none of it is ruled.
+
+- **Same answers and opposite answers.** On every row tried, the self-denying shape makes the two questions take opposite answers, and the self-affirming shape makes them take the same answer.
+- **Nesting turns "opposite answers" into contradiction.** When a "yes" to the first question implies a "yes" to the second, one of the two resting places is closed. Reflection on the argument then closes the other. Gödel's sentence survives because the reflection happens outside the system.
+- **The bridge column.** Read down the rows, the bridge asks whether a standard can vouch for itself as a guide to truth. Believed: refuted by one dissenter. Indubitable: supported only in a circle. Provable: not provable from inside (Gödel's second theorem). Known: granted by definition, in the row that has an outright paradox. Conceived: holds only on Parmenides's terms. The ancestor of this column is the ancient problem of the criterion.
+- **A conjecture.** The cost of a row's hidden rule may track how paradoxical the row is. This was judged by eye from three rows and is not checkable as stated.
+- **Rows may not be independent.** The doubt row became the knowledge row under one reading of "doubt".
+- **Score.** About forty cells. Every cell with any depth has a known or probable owner, except in the question row, where none was found.
+
 ## Neighbouring ideas
 
-Existing work covers parts of the technique. None of the items below sorts cases by question pair. No systematic search for that sorting has been done yet, so its novelty is unverified.
+Existing work covers most of the technique. Priest (1995) already joins the first batch of pairs to the second, and tabulates paradoxes by the predicate they turn on. The claims that still have no known owner are listed at the end of this section. No systematic search has been done for them, so their novelty is unverified.
 
 - **Self-refutation, classified by mechanism.** Mackie (1964) separates pragmatic from absolute self-refutation. Castagnoli argues that the ancient arguments aimed to show a thesis untenable in debate, not to settle its truth value ([Castagnoli, "Everything is true, everything is false"](https://durham-repository.worktribe.com/OutputFile/1535396)). That matches the status section above.
 - **Performative contradiction.** Habermas and Apel coined the term for a statement whose making presupposes what it denies. They credit Hintikka's 1962 paper on the cogito with the first elaboration ([Wikipedia, Performative contradiction](https://en.wikipedia.org/wiki/Performative_contradiction)). This is the shape where asking the first question supplies the second answer.
-- **Priest's Inclosure Schema.** In *Beyond the Limits of Thought*, Priest claims that one schema captures all the paradoxes of self-reference. One objection is that the schema captures only form, so it cannot tell a paradox from a proof by contradiction ([M-Phi blog, "Two objections to Priest's Inclosure Schema"](https://m-phi.blogspot.com/2013/04/two-objections-to-priests-inclosure.html)). This document draws that same line between the Liar and Tarski.
+- **Priest's Inclosure Schema.** In *Beyond the Limits of Thought* (1995), Priest claims that one schema captures all the paradoxes of self-reference, and he applies it to the sceptic, Protagoras, Anselm and Berkeley as well. The book was read in part on 14 November; see "Second neighbour: Priest (1995)" below. One objection is that the schema captures only form, so it cannot tell a paradox from a proof by contradiction ([M-Phi blog, "Two objections to Priest's Inclosure Schema"](https://m-phi.blogspot.com/2013/04/two-objections-to-priests-inclosure.html)). Priest draws that line himself, through the limitative theorems (p. 250).
 - **Lawvere and Yanofsky.** The formal scheme for the second batch, described above.
 
 ### Closest neighbour: Mackie (1964)
@@ -330,7 +457,54 @@ He also agrees with Passmore that arguing from self-refutation to positive concl
 - Statements that affirm d of themselves, such as Henkin's.
 - The comparison of rival Aligning Statements across history, such as Gaunilo against Anselm.
 
-So the first batch of this document is largely Mackie's territory, status section included. What this document adds is narrower: the bridge from his cases to the second batch, the sorting by pair and by shape, and the line between paradox and theorem.
+So the first batch of this document is largely Mackie's territory, status section included. An earlier version of this paragraph claimed two things for this document: the bridge from his cases to the second batch, and the line between paradox and theorem. Both are in Priest (1995); see the next section.
+
+### Second neighbour: Priest (1995)
+
+Read on 14 November in the first edition (Cambridge University Press, 1995): the introduction, chapter 3, sections 4.1–4.4 and 4.9, 9.1–9.5, 10.1–10.3, 10.6–10.7, 11.5–11.8 and the conclusion, about 90 of 256 pages. The full text was searched for the names this document's cases depend on. The second edition (2002) has later chapters that were not seen.
+
+**His frame.** The Inclosure Schema (pp. 142, 147). Take the totality Ω of everything with a property φ, and a function δ that builds an object from any suitable part x of Ω. The object is not in x (Transcendence) and is in Ω (Closure). Apply δ to Ω itself and the object is both in and not in Ω. He credits the formula to Russell (1905) and adds a condition on which parts are suitable.
+
+In OP terms, "is it in x?" and "is it in Ω?" are two questions asked of one constructed object, with forced answers no and yes. With x as the provable statements and Ω as the true ones, the object is Gödel's sentence. The contradiction is the case where x is Ω, so that the two questions collapse into one.
+
+**What he already has.**
+
+- **The blanket shape as a schema over predicates.** His Cognition Schema is "everything in this class is un-C", where C is known, true or rationally acceptable, applied to itself (pp. 43–44). He runs it on the sceptic, on Protagoras through Plato, and on "nothing is true" (pp. 49–58).
+- **The self-denying shape across truth, knowledge and provability.** One sentence with the predicate swapped (p. 159, and Table 9 on p. 160).
+- **Prior's theorem** (p. 58).
+- **Anselm and Berkeley, with the hidden rule named.** The Characterisation Principle: a thing described as having a property has it. It fails in general, so Anselm's argument fails and Berkeley's stands (pp. 61–65, 76–77).
+- **A hidden rule per family.** Some paradoxes work through a description. Others need a "bridge principle" such as the truth schema (p. 161).
+- **Paradox and theorem.** Tarski's theorem and both of Gödel's are what the paradoxes become if consistency is kept (p. 250).
+- **The pragmatic kind.** For a predicate that does not entail truth, he gets the second half from the practice of arguing for the claim (pp. 50–51). This is Mackie's pragmatic self-refutation. Mackie's 1964 paper is not cited.
+- **Use as a generator.** The paradoxes "can be multiplied ad lib once one knows the formula" (p. 142). He tabulates them by what fills each slot (Tables 7–9), and adds a fifth antinomy to Kant's four (section 6.9, not read).
+
+**What he does not have.** Checked by full-text search and the index.
+
+- The cogito, Augustine's argument, Moore's sentence, Fitch's knowability result.
+- Löb, Henkin, the truth-teller, or any self-affirming statement.
+- Turing's halting problem.
+- Any forced "yes", or any case where one answer is forced and the other left open. Every case in the book is a contradiction.
+- Questions as the items.
+
+**Where he disagrees.** He concludes that the contradictions are true, where this document's status section says the forcing is bought with an unlisted rule. He also argues against the usual exits:
+
+- **Levels.** Splitting a predicate into levels or contexts only moves the paradox: take "true at some level" and the construction runs again (pp. 168–170).
+- **Meaninglessness.** The language ruled meaningless is the language the solution is stated in, and it is plainly understood (pp. 253–254, against Grim).
+- **No totality.** Denying the totality cannot be said without quantifying over it (pp. 252–253).
+
+His general claim is that a contradiction suppressed at one limit comes back at another, usually as something that can no longer be said (p. 249). The revenge question in the question row is an instance. This bears on the fork in the companion record, where "it is gibberish" and "keep the levels apart" were the two exits on offer.
+
+### What is left for OP after Mackie and Priest
+
+Stated after reading both. None of it has been searched for systematically.
+
+1. **The forced answers that are not contradictions**, in the same table as the diagonal cases: the existence shape, the self-affirming shape, the cogito family. Mackie has some. Priest has none.
+2. **Two questions in place of one predicate.** Priest asks one question and gets both answers. The second question is what makes the cases in item 1 visible.
+3. **The same-answers and opposite-answers rule, and the bridge column.** Not found in what was read.
+4. **The question row.**
+5. **The status claim**, which Mackie shares and Priest opposes.
+
+The fair summary: Mackie owns the non-contradictory cases on truth-related pairs. Priest owns the contradictions and the bridge between the philosophical and the diagonal families. OP is a looser frame that holds both, and neither of them states it.
 
 ## Sources
 
@@ -357,3 +531,10 @@ Pages opened on 12 November 2026. The primary texts are cited through these page
 - [Brandon, "Quantifiers and the Pursuit of Truth"](https://global.uwi.edu/sites/default/files/bnccde/epb/quantifiers.html), *Educational Philosophy and Theory* 14, 1982. Used for its account of Mackie (1964).
 - [Mackie, "Self-Refutation: A Formal Analysis"](https://www.jstor.org/stable/2955461), *Philosophical Quarterly* 14 (1964), pp. 193–203. Read in full.
 - [Burnyeat, "Protagoras and Self-Refutation in Plato's *Theaetetus*"](https://www.jstor.org/stable/2183729), *Philosophical Review* 85 (1976), pp. 172–195. Read in full.
+
+Added on 14 November:
+
+- Priest, *Beyond the Limits of Thought*, Cambridge University Press, 1995 (first edition). Read in part, from a PDF supplied by Can; the pages are listed in the Priest section.
+- [Priest's Inclosure Schema, p. 156 of the second edition](http://www.autodidactproject.org/other/priest-limits-2.html), excerpt on R. Dumain's site. Read from Can's screenshot of the page.
+- [Varzi, "The Best Question"](https://philarchive.org/archive/VARTBQ), *Journal of Philosophical Logic* 30 (2001), pp. 251–258. Opening page only, from a search result.
+- Named from memory and not opened: Kaplan and Montague (1960), Smullyan's *Forever Undecided*, Burge, Conee and Grim on belief sentences, Searle on social facts, the "devil" parodies of Anselm, Gorgias, Parmenides. Prior (1961) is cited through Priest.
