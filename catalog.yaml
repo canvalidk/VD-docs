@@ -432,6 +432,22 @@ files:
     orig_name: null
     informs: null
     note: "WHAT IS A QUESTION? FIRST RUN OF THE OP TECHNIQUE, record, Claude-authored at his request 2026-11-12. Pair: is it a question / does it have an answer. Finding: 'every question has an answer' is one side of a forced choice (so an axiom), with the Liar-question as the item that forces it; he states the VD was built on that assumption. Holds the open items and the parked list for the technique. UNSORTED, held in inbox/; subject points to Theory or Core, placement is the sorter's call. Companion: op_technique_overlapping_problems_2026-11-12.md. UPDATED 2026-11-14 at his instruction: section 8 added (the rest of the question row, his game-show board example, Priest's objections to the 'gibberish' and 'levels' exits, which are open against the VD's rule) and parked item 7 corrected."
+  - path: "inbox/the_chain_2026-11-14.md"
+    type: md
+    role: primary
+    tags: [the-chain, language-problem, perfection, discipline, first-compiler, op-technique, unsorted]
+    project: null
+    status: draft
+    dup_group: null
+    math_normalized: null
+    math_flags: null
+    note_name: null
+    draft: null
+    current: null
+    variant: null
+    orig_name: null
+    informs: null
+    note: "THE CHAIN, markdown copy of the Claude doc written 2026-11-14 at his instruction ('write up an explanation of this VD connective tissue. The chain.') and copied to inbox/ at his instruction ('oh ye of course'). Joins the language problem, perfection, discipline, the first-compiler problem and the VD in six links; quotes his statements of 14 November with times; maps the perfection essay and the residue note onto the first compiler; lists where each piece is already written; ends with Claude's four parked objections. The chain is his; the fitting of earlier notes to it is Claude's and unruled. UNSORTED, held in inbox/; subject points to Theory near _note_language_problem, placement is the sorter's call. Related: op_technique_overlapping_problems_2026-11-12.md, what_is_a_question_op_run_2026-11-12.md. No math; not yet run through the intake gate because it has not left inbox/."
   - path: "inbox/NEWTON_ENTRY_STRUCTURE_SYNTHESIS_2026-11-08.md"
     type: md
     role: primary
