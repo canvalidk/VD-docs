@@ -1,5 +1,7 @@
 # VD — Valid Dictionary
 
+**New to the project? Start with [Foundations of the Valid Dictionary](FOUNDATIONS.md).** It follows one mechanics problem from the meaning of an entry to the evidence for a prediction, with links to the arguments, worked traces and open questions.
+
 Version-controlled home for the VD project. Each top-level folder is a **branch** of the project — tied to a publishing strategy and (currently) to its own Claude AI project.
 
 ## Branches
