@@ -8,7 +8,7 @@ Where did the reader get permission to use the same tension on both sides? What 
 
 The **Valid Dictionary (VD)** aims to reconstruct how a physicist gets from a question and a scene to a prediction. It treats a theory as a generator of predictions. Each run pairs an answer with a **trace** of what the entries required, what the reader supplied and what they did. A trace can also show exactly where work stopped. The larger ambition is to discover commitments even a competent physicist might overlook, then put those commitments to work in deduction and experiment.
 
-**First pass.** Read this page in order, then try the [reading check](#a-check-for-a-fresh-reader). For a short route through the original arguments, read [what the VD is trying to do](Theory/Orientational/what_the_vd_is.md), [The Chain](inbox/the_chain_2026-11-14.md), [Theory Logical Structure](Theory/theory_logical_structure/THEORY_LOGICAL_STRUCTURE_2026-11-05.md) and [the Atwood comparison](Theory/atwood_set_comparison_v3_trace/atwood_set_comparison_v3_trace_2026-11-08.md). The other links let you follow a particular question.
+**First pass.** Read this page in order, then try the [reading check](#a-check-for-a-fresh-reader). For a short route through the original arguments, read [what the VD is trying to do](Theory/Orientational/what_the_vd_is.md), [The Chain](Theory/the_chain/the_chain_2026-11-14.md), [Theory Logical Structure](Theory/theory_logical_structure/THEORY_LOGICAL_STRUCTURE_2026-11-05.md) and [the Atwood comparison](Theory/atwood_set_comparison_v3_trace/atwood_set_comparison_v3_trace_2026-11-08.md). The other links let you follow a particular question.
 
 | Start with a question | Follow it through |
 | --- | --- |
@@ -24,9 +24,9 @@ Before anyone can doubt `1 + 1 = 2`, the marks have to do enough for someone to 
 
 [The language problem](Theory/_note_language_problem/language_problem_revised_draft_d2.md) describes a move called **perfection**. On one disputed matter, one party yields authority to the other's standard. The result is exact relative to that standard for as long as the agreement holds. If the standard keeps moving, the move fails.
 
-[The Chain](inbox/the_chain_2026-11-14.md) connects this to building a first compiler. The builder takes the behaviour of the hardware as given and builds a language out of operations it already performs. The VD tries this with trained readers. For example, schooling makes `+` reliably elicit addition. A writer can use that response to teach a new operation, then use the new operation in a later entry. The VD calls the stability this requires **discipline**.
+[The Chain](Theory/the_chain/the_chain_2026-11-14.md) connects this to building a first compiler. The builder takes the behaviour of the hardware as given and builds a language out of operations it already performs. The VD tries this with trained readers. For example, schooling makes `+` reliably elicit addition. A writer can use that response to teach a new operation, then use the new operation in a later entry. The VD calls the stability this requires **discipline**.
 
-**Open.** This suggests how a technical language can get started among readers who share some training. How the very first shared standard could arise remains a harder question. The [question exercise](inbox/what_is_a_question_op_run_2026-11-12.md) uses the [Overlapping Problems technique](inbox/op_technique_overlapping_problems_2026-11-12.md) to examine a related difficulty. What entitles us to call a string a question?
+**Open.** This suggests how a technical language can get started among readers who share some training. How the very first shared standard could arise remains a harder question. The [question exercise](Theory/what_is_a_question_op_run/what_is_a_question_op_run_2026-11-12.md) uses the [Overlapping Problems technique](Theory/op_technique_overlapping_problems/op_technique_overlapping_problems_2026-11-12.md) to examine a related difficulty. What entitles us to call a string a question?
 
 ## 2. Meaning
 
@@ -62,7 +62,7 @@ The VD's [law-house rules](Core/VD_LAW_HOUSE_FOUNDATION.md) organise a law aroun
 
 In this example acceleration is the anchor. Net force and inertial mass are the two winter words. This is the intended structure. An edition can still lack a wall. The [mass example](#further-tests-of-the-reconstruction) shows why three ways of reading one equation give different computational problems.
 
-**Open.** The rules specify how to write a VD law. Whether every physical law admits this treatment remains a research question. [Why three law corners?](Theory/law_corners_and_the_orientation_trap/why_three_law_corners_2026-10-19.md) flags a disagreement with rule 8 about how much one corner may say. [Triplet minimality and house count](Theory/triplet_minimality_and_house_count/triplet_minimality_and_house_count_2026-11-01.md) asks whether the structure is necessary, what depends on log order and where persistence belongs. Requiring a headword to anchor at most one law is a [separate, disputed restriction](inbox/unique_november_and_3cnf_2026-11-21.md).
+**Open.** The rules specify how to write a VD law. Whether every physical law admits this treatment remains a research question. [Why three law corners?](Theory/law_corners_and_the_orientation_trap/why_three_law_corners_2026-10-19.md) flags a disagreement with rule 8 about how much one corner may say. [Triplet minimality and house count](Theory/triplet_minimality_and_house_count/triplet_minimality_and_house_count_2026-11-01.md) asks whether the structure is necessary, what depends on log order and where persistence belongs. Requiring a headword to anchor at most one law is a [separate, disputed restriction](Theory/unique_november_and_3cnf/unique_november_and_3cnf_2026-11-21.md).
 
 ## 5. Execution
 
