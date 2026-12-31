@@ -464,6 +464,22 @@ files:
     orig_name: null
     informs: null
     note: "UNIQUE-NOVEMBER AND 3-CNF (148 lines), record written to inbox/ at his request 2026-11-21 in a Gemini session, pushed the same day (b982d2e) without a catalog row; row added 2026-12-02 (sha256 c403fd127d69) so the catalog matches the tree. Bounded-occurrence 3-CNF and Tovey splitting as the counterpart of the triplet-minimality split; Tseitin fan-out le 1 as unique-November; an off-by-one on the equivalence principle; reads R-LAW-05 as a no-hubs canonicalisation rule. Attribution marked [Can]/[Gemini]; literature checked via search summaries only. Was UNSORTED in inbox/. SORTED 2026-12-24 at his instruction from inbox/ to its own Theory record folder by the Theory convention. Not filed in Theory/triplet_minimality_and_house_count/, where its header points: it says itself that it extends that record and neither supersedes nor corrects it, so there is nothing to bind in that folder (the precedent is that record's own placement outside triplet_as_admission_event/). No informs link or -informing copy. Not a criticism of the entry structure (SORTING 2a): its pressure point is a Core rule, R-LAW-05, and accepting it changes no Newton entry. RULING STILL OWED: R-LAW-05 as a no-hubs convention, as DUBIOUS, or dropped. Normalization 2026-12-24: check run, no math delimiters to convert, nothing banked."
+  - path: "Theory/independent_supply/independent_supply_principle_2026-12-31.md"
+    type: md
+    role: primary
+    tags: [theory, independent-supply, triplet, law, predictive, walls, mass-estimator, haze, force-sum, claude]
+    project: independent_supply
+    status: draft
+    dup_group: null
+    math_normalized: null
+    math_flags: null
+    note_name: independent_supply
+    draft: null
+    current: null
+    variant: null
+    orig_name: null
+    informs: null
+    note: "THE PRINCIPLE OF INDEPENDENT SUPPLY, quick record written by Claude 2026-12-31 at his request ('lets write a quick record about the principle of independent supply') and filed directly in its own Theory folder; placement is Claude's call under the 2026-09-24 standing rule, his to overrule. UNRULED. HIS PRINCIPLE, quoted as typed: a law must be predictive, so in a triplet any two sides must be usable to find the third; each side is therefore an input twice and cannot depend on the other two, so it must be possible to supply each side of a law independently. He gives it as the mass estimator's three-ended argument generalised (why_inertial_mass_must_be_estimated sec 7). APPLIED TO HAZE: haze cannot depend on the contribution's size or on the interaction set, because it must be usable to predict the contribution (P-FS2) - which gives a reason for his 12-31 direction that haze is an input supplied from somewhere distinct from contributions. PARKED BY CLAUDE, not discussed: whether independent means per use or independent of the law (mass is supplied through Newton II at other readings plus persistence); indexed-by versus computed-from for the interaction set (P-FS4 defines haze per account); whether the principle is the full-house condition of triplet_minimality_and_house_count_2026-11-01, given that why_three_law_corners lets a wall use the law. Companions: haze_and_momentum_conservation_2026-12-31 and haze_built_up_picture_provisional_2026-12-31 in Newton-analysis/_dscn_haze."
   - path: "Theory/model_as_whnf_trace/model_as_whnf_trace_2026-12-25.md"
     type: md
     role: primary
