@@ -4,6 +4,8 @@
 
 > **Status.** A record of one conversation (31 December, 13:43 to 14:14). Nothing here is ruled and no installed entry changes. Can called it "good progress" and also said "we aren't done yet". Read it as a line of reasoning that stops partway.
 
+> **Correction, 1 January 2027.** Can pointed out that a radiating particle's speed does change, because its glow is even only on average. He is right. The first row of §8 gave a statement about the average as if it were about the particle. The correction is §8a. The main line (§§2 to 7) is unchanged, and §5 gains its cleanest case.
+
 Can's statements are quoted as typed, with the time sent.
 
 **Grades.** *[Can]*: he stated it. *[Agreed]*: one of us proposed it and the other accepted it. *[Claude]*: Claude's step, not objected to and not ruled. *[Retracted]*: said by Claude, then withdrawn. *[Open]*: not settled.
@@ -195,11 +197,32 @@ Recorded so that it is neither lost nor mistaken for part of the agreed line.
 
 | What Claude said in his first answer (between 13:43 and 13:51) | Status |
 |---|---|
-| Losing energy does not by itself mean losing speed. The radiated energy comes from internal heat. Seen from the body's own frame an even glow picks out no direction, so on average the velocity stays. | *[Claude]* Not taken up. |
-| The momentum falls because the mass falls, at the radiated power over $c^2$. A calculation for a decaying atom found an apparent friction and traced it to this ([Sonnleitner, Trautmann and Barnett 2017](https://doi.org/10.1103/PhysRevLett.118.053601), read through an automatic summary). | Set aside. It needs changing mass, which §2 holds fixed, and it leaves Newton. |
+| Losing energy does not by itself mean losing speed. The radiated energy comes from internal heat. Seen from the body's own frame an even glow picks out no direction, so on average the velocity stays. | *[Claude]* **Corrected 1 January 2027.** True of the average only. See §8a. |
+| The momentum falls because the mass falls, at the radiated power over $c^2$. A calculation for a decaying atom found an apparent friction and traced it to this ([Sonnleitner, Trautmann and Barnett 2017](https://doi.org/10.1103/PhysRevLett.118.053601), read through an automatic summary). | Set aside. It needs changing mass, which §2 holds fixed, and it leaves Newton. After §8a it is also not needed for the main line. |
 | "Total haze on the listed bodies equals minus the rate at which the hidden parts gain momentum." | *[Retracted]* A postulate presented as a derivation. It assumes the hidden parts have momentum and obey closure, which is the thing in question. |
 | The Pioneer probes as a real case: a steady unexplained acceleration, later matched to about 80 %, within the errors, by an independent model of the spacecraft's heat ([Turyshev et al. 2012](https://doi.org/10.1103/PhysRevLett.108.241101), read through an automatic summary). | Kept as an example only. Not discussed. |
 | If any missing momentum can be called hidden, conservation can never fail. | Kept, as the second condition in §7. |
+
+---
+
+## 8a. Correction of 1 January 2027: a glowing particle's velocity does change
+
+> I just realised, we got something wrong... BBR can change in speed. Cause its only even in all directions on average. *(1 January 2027, 17:14)*
+
+**What was wrong.** Claude's first answer on 31 December said the speed stays, and §8 recorded that as "on average the velocity stays". The statement is true of the average over many runs. It was allowed to read as a statement about the particle. In any one run each photon kicks the particle in some direction, and the kicks do not cancel.
+
+The 11 December thermal-recoil record already had this: for a single photon the average recoil is zero and the actual recoil is never zero. It also breaks a rule Claude had stated himself, that haze is one definite force in a run and averages only describe what carries between runs.
+
+**The careful statement.** Mass is held fixed, as in §2.
+
+- In a single run the particle's velocity changes, and so does its momentum. *[Can]*
+- Averaged over many runs the velocity change is zero. *[Claude]*
+- The speed is as likely to rise as to fall. It does not drop systematically, so "losing energy, thus speed" still does not follow. The radiated energy comes out of the heat. *[Claude]*
+- The spread grows with time. For the 50 nm sphere of the 11 December record it is about $1\times10^{-7}$ m/s after one second, the figure already in §5's table. *[Claude]*
+
+**What it does to the main line.** *[Claude]* It helps it. A lone glowing particle with an empty list is mechanically closed, and its velocity still changes in every run. That is the cleanest case of closure without conservation, and it needs no change of mass. It sits inside fixed-mass Newton.
+
+It also means Can's opening question in §1 was closer to right than Claude's first answer made it look. The speed and the momentum do change. What was open to dispute was only "loses" and "because of the energy".
 
 ---
 
